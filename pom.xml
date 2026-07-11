@@ -40,6 +40,11 @@
       <artifactId>junit-jupiter-params</artifactId>
       <scope>test</scope>
     </dependency>
+<dependency>
+    <groupId>io.aboutcode.stage.persistence.relational</groupId>
+    <artifactId>mysql</artifactId>
+    <version>4.0.2</version>
+</dependency>
   </dependencies>
 
   <build>
